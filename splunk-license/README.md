@@ -29,6 +29,7 @@ The meter counts the text of each event. The capture is 215,039,161 bytes on dis
 - The 63.91% belongs to this capture.
 - The figure is ingest only. Indexed storage, search speed and retention were not measured.
 - The meter reading here is from Splunk Enterprise, and Splunk Cloud, workload pricing included, is outside this benchmark.
+- Security sources read by Splunk add-ons, CIM data models and a Splunk Cloud run are in [splunk-security-sources](../splunk-security-sources/).
 
 ## Rerunning the benchmark
 

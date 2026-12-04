@@ -9,6 +9,7 @@ Each directory has a short README with the result, a RECORD.md with the full met
 | Benchmark | What it measures | Result |
 |---|---|---|
 | [splunk-license](splunk-license/) | License meter bytes, original versus compact events | 63.91% fewer metered bytes, and every compact event read back as its original |
+| [splunk-security-sources](splunk-security-sources/) | License, disk and CIM data models for Windows Security, FortiGate and three other sources | 66.0% less license with templates counted, and data model searches returned raw's rows |
 
 ## Datadog
 
