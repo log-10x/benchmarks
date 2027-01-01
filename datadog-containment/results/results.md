@@ -7,7 +7,7 @@ All figures below come from this run's files in `results/` and are rendered by `
 - OpenTelemetry demo 3.1.0 (`compose.yaml` + `compose.full.yaml`), every container's stdout and stderr through the Docker `fluentd` driver to Fluent Bit 4.2, which keeps a raw copy, hands each record to the log10x Receiver and writes what comes back to one file per `routeState`.
 - Receiver: `log10x/edge-10x:1.1.142@sha256:24e31c07a95e1f7dc356f11dc5cac4b21602ff91040ea831f94668b05afe6bf1`, the released image with its own config and modules, launched with the values log10x-mcp 1.30.58 renders (below).
 - Plan: log10x-mcp 1.30.58 `poc_from_local` on the quiet capture with `{"headroom": 2, "action": "offload", "error_floor": 0.5}`, engine `log10x/edge-10x:1.1.142@sha256:24e31c07a95e1f7dc356f11dc5cac4b21602ff91040ea831f94668b05afe6bf1`.
-- Demo setting from the rig: `FLAGD_CACHE=disabled` on checkout, so its flagd provider asks flagd on every order and a scheduled kafkaQueueProblems change reaches it (`rig/README.md`, "checkout's flag cache").
+- Demo setting from the rig: `FLAGD_CACHE=disabled` on checkout, so its flagd provider asks flagd on every order and a scheduled kafkaQueueProblems change reaches it (`rig/SETUP.md`, "checkout's flag cache").
 - Scheduler: flagd-ui, seed 20261014, interval 600 s, hold 240 to 480 s, one flag at a time, flags kafkaQueueProblems (on), cartFailure (100%), paymentFailure (100%), recommendationCacheFailure (on), loadGeneratorFloodHomepage (on), emailMemoryLeak (1000x). Scheduled run 12:47:51 to 14:02:55 UTC on 2026-10-15.
 
 ## Timeline (UTC)

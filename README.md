@@ -1,6 +1,6 @@
 # log10x benchmarks
 
-Public benchmarks of [log10x](https://www.log10x.com/?utm_source=github&utm_medium=readme&utm_campaign=benchmarks&utm_content=hero) on Splunk, Datadog, Elasticsearch, ClickHouse and CloudWatch. Each one can be rerun.
+Public benchmarks of [log10x](https://www.log10x.com/?utm_source=github&utm_medium=readme&utm_campaign=benchmarks&utm_content=hero) on Splunk, Datadog, Elasticsearch, ClickHouse and CloudWatch. Most can be rerun from this repository.
 
 Where a test ran on a platform, most figures come from the platform's own meter. Each directory has a short README, the full record and the raw results.
 
@@ -60,7 +60,7 @@ Where a test ran on a platform, most figures come from the platform's own meter.
 
 ## How to rerun
 
-Each README has the command to rerun it. Most full runs need Docker and a public data download. Two need a platform account: a Datadog org with Flex Logs, and a ClickHouse Cloud organization.
+Each README says how to rerun or check its result. Most full runs need Docker and a public data download. Two need a platform account: a Datadog org with Flex Logs, and a ClickHouse Cloud organization.
 
 CI recomputes the committed figures of nine benchmarks from the kept raw counts. [RECORD.md](RECORD.md) lists the pinned versions and what CI checks.
 

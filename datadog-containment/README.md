@@ -18,7 +18,7 @@ Postgres's DETAIL and STATEMENT lines carry no level, so an ERROR that passes ar
 
 ## How it was measured
 
-The OpenTelemetry demo ran under Docker for 75 minutes while a seeded scheduler switched its own failure flags on and off. The 10x Receiver's output was counted locally by route, and nothing was sent to a Datadog account. Memory comes from a replay of the same capture.
+The OpenTelemetry demo ran under Docker for 75 minutes while a seeded scheduler switched its failure flags. The 10x Receiver's output was counted locally by route, and nothing was sent to Datadog. Memory comes from a replay of the same capture.
 
 ## Run it
 

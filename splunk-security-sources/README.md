@@ -24,7 +24,8 @@ The 10x Receiver sends the text each log statement repeats to Splunk once, and e
 A heavy forwarder sent one copy of each event to a raw indexer and one through the 10x Receiver to a compact indexer, on Splunk Enterprise 10.4.3. License is each indexer's own usage log, over three replayed days.
 
 - The Windows XML set repeats a few thousand events, which raises its saving.
-- The disk figures are with fields at search time. Field profiles for data models add indexed fields, so those indexes can use more disk while license still goes down.
+- The disk figures are with fields at search time.
+- Field profiles for data models add indexed fields, so those indexes can use more disk while license still goes down.
 
 ## Check it yourself
 

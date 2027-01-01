@@ -17,7 +17,7 @@ The bound was 1.10 times the budget from 20 minutes after the jump. With moved l
 
 ## How it was measured
 
-A scheduled run read the hot node's store and set the 10x engine's byte limit per log statement to fit the budget. A second cluster got a copy of every line and a fixed Fluent Bit reroute of its largest service. Each cluster received every non-blank line.
+A scheduled run read the hot node's store and set the 10x engine's byte limit per log statement to fit the budget. A second cluster got the same lines, with a fixed Fluent Bit reroute of the largest service. Each cluster received every non-blank line.
 
 - The test ran on a clock six times faster than real time, so lines stayed 2 hours on hot.
 - Moved lines peaked at 20.7 MB on warm.
@@ -26,9 +26,8 @@ Scope: one run per setup, on two self-managed Elasticsearch 9.5.5 clusters repla
 
 ## Run it
 
-```
-# from elastic-hot-tier-budget/: recompute the warm-node comparison from the committed readings
-python3 rig/score-two-arm.py results-two-arm-warm
-```
+The scores are committed: [results-two-arm-warm/score.out](results-two-arm-warm/score.out) for the warm node and [results-two-arm/score.json](results-two-arm/score.json) for the hot node.
 
-[RECORD.md](RECORD.md) has the full rerun steps, every run with its criteria, and the rig.
+A full rerun takes about four hours. It needs Docker with room for 7.1 GiB of container limits, a built log10x-mcp checkout and a GitHub token that can push a policy branch.
+
+[RECORD.md](RECORD.md) has the rerun commands, every run with its criteria, and the rig.

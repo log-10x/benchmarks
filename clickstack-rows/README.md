@@ -1,6 +1,6 @@
 # Holding ClickHouse rows at a set rate as load grows
 
-Can the rows written to ClickHouse stay at a set rate while log volume grows 2.5 times? They stayed between 0.91 and 1.13 of the set rate, while a fixed collector rule let its table grow to 2.95 to 3.42 times its starting level at full load.
+Can the rows written to ClickHouse stay at a set rate while log volume grows 2.5 times? They stayed at 0.91 to 1.13 of the set rate. With a fixed collector rule, rows reached 2.95 to 3.42 times their starting level at full load.
 
 | Minutes | Lines a second | Rows, 10x engine | Share of the set rate | Rows, collector rule |
 |---|---:|---:|---:|---:|
