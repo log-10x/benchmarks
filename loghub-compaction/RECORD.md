@@ -98,3 +98,9 @@ difference; CI runs it.
 | `report.py` | renders `results/results.json`, `results/results.md` and the table above; `--check` fails on drift |
 | `ledger.json` | the figures the compaction post carries, from the 2026-10-05 measurement |
 | `results/<corpus>.json` | each corpus's counts and output hashes |
+
+## Why the datasets differ
+
+HDFS and OpenStack sit at the low end of the middle because their lines are mostly values: block IDs, PIDs, and byte counts, with little fixed text between them, and the values ship on every event regardless. Hadoop, Spark, and Apache sit at the high end because they write more repeated message text around their values.
+
+HealthApp and Android are mobile logs whose component names and tags ship as values, beside the timestamps and IDs.

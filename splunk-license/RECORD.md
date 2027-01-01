@@ -203,3 +203,7 @@ asset the [`otel-denominators/`](../otel-denominators/) and
 [`clickhouse-clickstack/`](../clickhouse-clickstack/) benchmarks run on, which
 is what lets the licence-metered figure here be set beside the file ratios
 there.
+
+## The Monitoring Console searches
+
+The two Monitoring Console searches in [conf/searches](conf/searches/), `mc_historic_by_index.spl` and `mc_historic_no_split.spl`, each leave out one thing from the console's own: the stack or pool size overlay macro, which adds the quota as a second series and no usage figure.

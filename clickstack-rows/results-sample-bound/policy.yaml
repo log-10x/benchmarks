@@ -67,7 +67,7 @@ schedule:
   scheduler: github_actions
 
 config_plane:
-  repo: /Users/talweiss/git/l1x-co/wt-rows2/clickstack-rows/results-sample-bound/policy-clone
+  repo: ~/git/l1x-co/wt-rows2/clickstack-rows/results-sample-bound/policy-clone
   delivery: gitops
   # the run commits straight to this branch; the engine's gitops pull reads it (GH_BRANCH)
   policy_branch: test/clickhouse-rows-policy

@@ -37,7 +37,7 @@
   }
  },
  "log10x_mcp": {
-  "path": "/Users/talweiss/git/l1x-co/wt-mcp-main2",
+  "path": "~/git/l1x-co/wt-mcp-main2",
   "commit": "d6fa2b1129a4b780db3338b7f327186864ce0907",
   "branch": "HEAD",
   "describe": "d6fa2b1 Doctor reads the config generation from its own series; 1.30.84 (#297)",

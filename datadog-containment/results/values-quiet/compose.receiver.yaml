@@ -9,8 +9,8 @@ services:
       - "ACTION_LOOKUP_FILE=/etc/tenx/lookups/actions.csv"
       - "TENX_FLUENTBIT_OUTPUT_HOST=fluent-bit"
     volumes:
-      - "/Users/talweiss/git/l1x-co/benchmarks/datadog-containment/results/values-quiet/caps.csv:/etc/tenx/lookups/caps.csv:ro"
-      - "/Users/talweiss/git/l1x-co/benchmarks/datadog-containment/results/values-quiet/actions.csv:/etc/tenx/lookups/actions.csv:ro"
+      - "~/git/l1x-co/benchmarks/datadog-containment/results/values-quiet/caps.csv:/etc/tenx/lookups/caps.csv:ro"
+      - "~/git/l1x-co/benchmarks/datadog-containment/results/values-quiet/actions.csv:/etc/tenx/lookups/actions.csv:ro"
     command:
       - "@run/input/forwarder/fluentbit"
       - "@apps/receiver"

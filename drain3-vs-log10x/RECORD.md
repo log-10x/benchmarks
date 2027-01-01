@@ -146,3 +146,7 @@ The engine is a codec, run in two passes:
 ## Versions
 
 Drain3 0.9.11 · log10x engine 1.1.136 (`log10x/pipeline-10x:1.1.136@sha256:fccff37a6a41e52eb4df8a108d042b0176210842b7ed25f08b1419df3a37904f`) · loghub 2k samples.
+
+## Template counts against the hand labels
+
+The 1,363 templates in loghub's hand labels are closer to Drain3's count than to the engine's.

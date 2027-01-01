@@ -45,7 +45,7 @@ def main():
     L.append(f"- Plan: log10x-mcp {poc['mcp_version']} `poc_from_local` on the quiet capture with `{json.dumps(poc['args']['fleet_default'])}`, engine `{poc['engine_image']}`.")
     rig_overlay = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'compose.rig.yaml')
     if os.path.exists(rig_overlay) and 'FLAGD_CACHE=disabled' in open(rig_overlay).read():
-        L.append("- Demo setting from the rig: `FLAGD_CACHE=disabled` on checkout, so its flagd provider asks flagd on every order and a scheduled kafkaQueueProblems change reaches it (`rig/README.md`, \"checkout's flag cache\").")
+        L.append("- Demo setting from the rig: `FLAGD_CACHE=disabled` on checkout, so its flagd provider asks flagd on every order and a scheduled kafkaQueueProblems change reaches it (`rig/SETUP.md`, \"checkout's flag cache\").")
     acts = A.get('activations', [])
     if acts:
         L.append(f"- Scheduler: flagd-ui, seed {A['seed']}, interval 600 s, hold 240 to 480 s, one flag at a time, flags kafkaQueueProblems (on), cartFailure (100%), paymentFailure (100%), recommendationCacheFailure (on), loadGeneratorFloodHomepage (on), emailMemoryLeak (1000x). Scheduled run {hms(ph['scheduled'][0])} to {hms(ph['scheduled'][1])} UTC on {datetime.datetime.fromtimestamp(ph['scheduled'][0], datetime.timezone.utc).date()}.")

@@ -185,3 +185,17 @@ The engine is commit `0cd458f0f` (log-10x/engine, branch `fix/e103-sequence-key`
 In this run, kafka's four startup lines (seq 2751 to 2754) came back as four kafka records, one line each. The jaeger record at seq 2750 holds only its own line.
 
 **Rig additions.** `ARM_A_ONLY=1` in `phases-two-arm.sh` runs arm A alone: no cluster B, no copy to it, and every returned record written whole to `data/returned.jsonl`. `gen-receiver-values.mjs` passes `TENX_JAVA_HEAP` to the Receiver. `score-e103.py` makes the count above.
+
+## Rerunning the warm-placement run
+
+```
+# from elastic-hot-tier-budget/, with Docker running
+# set POLICY_REPO=<owner/repo> to use your own copy of log-10x/config with branch test/elastic-hot-tier-policy
+export RESULTS=$PWD/results-rerun MCP=/path/to/log10x-mcp GH_TOKEN=$(gh auth token) \
+  ENGINE_IMAGE=ghcr.io/log-10x/edge-10x:1.1.150
+python3 rig/make-replay.py otel-sample-200mb.log   # release otel-sample-v1 of log-10x/config
+rig/phases-two-arm-warm.sh                         # about four hours
+python3 rig/score-two-arm.py "$RESULTS"
+```
+
+A rerun needs Docker with room for 7.1 GiB of container limits, a built log10x-mcp checkout at c1b456a and a GitHub token that can push the policy branch.

@@ -190,7 +190,7 @@ records; the delivery totals are unaffected); the Receiver's windows start at a 
 | `results/hourly.csv` | The hourly table with the allowances |
 | `results/x.json`, `results/x-method.txt` | X, the frontend number, and how they were set |
 | `results/policy.yaml` | The policy the budget runs read |
-| `results/budget-runs/<stamp>/` | Each run: the report, the four files and the report as committed, the diff |
+| `results/budget-runs/<stamp>/` | Each run: the report, the four files as committed, the diff |
 | `results/policy-branch-log.txt` | The policy branch's commits |
 | `results/meter-hourly-0801.json`, `results/meter-hourly-1804.json` | Datadog's meter, hourly, as read at 08:01 and 18:04 |
 | `results/captures/*.tsv.gz` | The rig's captures without log text: container, times, route, hash, statement, level, lines |
@@ -222,3 +222,7 @@ rig/ddenv.sh python3 rig/analyze.py   # after the last hour has reported
 
 `rig/analyze.py` reads `results/data/` when the full captures are there and the committed
 `results/captures/` otherwise; without Datadog keys it reads the saved meter file.
+
+## How a marked event reaches Flex
+
+The engine marks the events that should move with an attribute. A Flex-only index whose filter matches that marker receives them, because Datadog indexes are first match wins and that index is ordered before the catch-all.

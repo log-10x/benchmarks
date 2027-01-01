@@ -1,5 +1,5 @@
 #!/bin/bash
-# E100/E101 install proof. Subcommands, in the order the README ran them:
+# E100/E101 install proof. Subcommands, in the order RECORD.md ran them:
 #   render <hot_tier_gb>   render.mjs: the recipe (advise_retriever), the Receiver (advise_install),
 #                          policy.yaml (setup_recurring, the local policy checkout as its config plane)
 #   policy-init            a local bare repo as the policy remote: policy.yaml on main, the seed files

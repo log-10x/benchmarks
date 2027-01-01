@@ -18,7 +18,7 @@
 #   down             stop the injector, snapshot logs, docker compose down (images kept)
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
-DEMO=${DEMO:-/Users/talweiss/git/l1x-co/otel-demo-3.1.0}
+DEMO=${DEMO:-$HOME/git/l1x-co/otel-demo-3.1.0}
 export RIG_DIR=$HERE
 RESULTS=${RESULTS:-$HERE/../results}
 export RIG_DATA=${RIG_DATA:-$RESULTS/data}

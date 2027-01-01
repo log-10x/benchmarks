@@ -239,7 +239,7 @@ rate/module.yaml all equal).
   pulled), fleet default from the five quiet windows, same guard and floor. If the guard
   trips again the run stops there and results.md reports what exists.
 - Churn source (13:19 UTC): another chat's benchmark writes
-  /Users/talweiss/git/l1x-co/wt-bench-floor/datadog-service-control/runs/full-A-control/routed.jsonl
+  ~/git/l1x-co/wt-bench-floor/datadog-service-control/runs/full-A-control/routed.jsonl
   (257 MB and growing at that time); five session scratchpads under /private/tmp/claude-501
   hold 173 to 856 MB each. None of it is this rig's. Docker.raw 24,305 MB.
 - 13:20 UTC restart: `run.sh up` with RIG_CAP=246736 (Receiver in cap mode from the
@@ -261,7 +261,7 @@ rate/module.yaml all equal).
   ran again. No flag had fired yet, so the scheduled run holds no incident. Free space on
   this Mac moved by 3 GB in five minutes twice in 20 minutes, both times while the rig's
   own files grew by under 5 MB and Docker's disk stayed flat; the writer is another chat's
-  benchmark under /Users/talweiss/git/l1x-co/wt-bench-floor and its session scratchpads.
+  benchmark under ~/git/l1x-co/wt-bench-floor and its session scratchpads.
 - The rig is complete and reproducible: `RIG_CAP=246736 ./run.sh up && ./run.sh
   wait-healthy && SEED=20261014 ./run.sh sched 900 240 480` restarts the scheduled run
   from the images already on disk once the host has room above the floor.
