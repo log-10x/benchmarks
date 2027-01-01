@@ -9,9 +9,9 @@ Do pattern names survive an engine upgrade? Across three releases, 1.1.140 to 1.
 | OTel demo, 10 hours | 1.1.140 to 1.1.141 | 157,228 | 0 | 0 of 2,687 |
 | OTel demo, 10 hours | 1.1.141 to 1.1.142 | 157,228 | 0 | 0 of 2,687 |
 
-A per-pattern budget, a routing rule or a cost report keys on the pattern name or its hash, so a stable name keeps those rules working after an upgrade.
+A per-pattern budget, a routing rule or a cost report keys on the pattern name or its hash.
 
-Names come from library words, so changing the library can rename patterns. All three releases carried the same symbol library, so the test isolates the engine.
+Names come from library words, so changing the library can rename patterns. The zero counts are for these three releases, which carried the same symbol library.
 
 ## How it was measured
 

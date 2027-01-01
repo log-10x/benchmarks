@@ -9,7 +9,9 @@ Can Datadog index filters cut the volume inside one service? For Kafka, yes: eig
 | B, 6,226 events | A's filters, unchanged | 8 | 4,658 |
 | B | A's limit, unchanged | 1 | 3,493 |
 
-On this data, a team can get the same cut with filters it writes itself. It finds and writes eight filters, where the limit is one number for every pattern in the service.
+On capture A, eight filters a team writes itself moved 586 more events than the limit.
+
+On capture B, with the rules unchanged, the filters moved 4,658 events and the limit 3,493. Of B's 317 lifecycle events, from patterns A lacks, the limit moved 95 and the filters none.
 
 A filter looks like `service:kafka @logger.name:<class>`. The limit is a number of bytes per pattern per 240-second window, and the 10x engine marks events over it for a Flex index.
 

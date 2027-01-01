@@ -16,7 +16,9 @@ Can the rows written to ClickHouse stay at a set rate while log volume grows 2.5
 | 140 to 150 | 35 | 5,443 | 1.09 | 9,179 |
 | 150 to 160 | 35 | 5,052 | 1.01 | 8,142 |
 
-One window, at the start of an error storm, read 1.13 against the 1.10 bound [set before the run](METHOD_TWO_ARM.md). CPU varied too much to separate the two setups.
+The highest window, at the start of an error storm, read 1.13 of the set rate against a 1.10 bound [set before the run](METHOD_TWO_ARM.md).
+
+Insert and merge CPU for the engine's table peaked at 1.24 of its starting level, against a 1.10 bound. The collector rule's CPU read 0.40 to 1.61 of its own starting level at full load.
 
 Lines over the limits, apart from a sample, went to a bucket in the account.
 

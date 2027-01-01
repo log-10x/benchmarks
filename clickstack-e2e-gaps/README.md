@@ -14,7 +14,7 @@ ClickHouse skips an object by its path, which holds the service and the day. Add
 
 Insert and merge CPU was 10.1 seconds with nothing moved and 8.1 with a limit per message type. It was 2.7 with a collector rule that moves the two busiest services' INFO and DEBUG lines, whose rows carry no message type to count by.
 
-With the engine set to acknowledge after writing, killing the collector, the engine or both lost 0 lines in two runs and stored at most 997 of 197,430 twice.
+With the engine acknowledging after writing, killing the collector, the engine or both lost 0 lines in two runs and stored at most 997 of 197,430 twice. With the engine acknowledging on receipt, the same kills lost 24,900 to 32,203 lines.
 
 ## How it was measured
 
