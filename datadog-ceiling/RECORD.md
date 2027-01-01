@@ -222,3 +222,7 @@ rig/ddenv.sh python3 rig/analyze.py   # after the last hour has reported
 
 `rig/analyze.py` reads `results/data/` when the full captures are there and the committed
 `results/captures/` otherwise; without Datadog keys it reads the saved meter file.
+
+## How a marked event reaches Flex
+
+The engine marks the events that should move with an attribute. A Flex-only index whose filter matches that marker receives them, because Datadog indexes are first match wins and that index is ordered before the catch-all.
