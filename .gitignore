@@ -7,6 +7,9 @@
 # ... except the committed per-dataset stability results (small JSON)
 !**/bench/stability/stability_*.json
 
+# the report copy each scheduled budget run fetches
+**/budget-runs/*/latest.md
+
 # python
 __pycache__/
 *.pyc

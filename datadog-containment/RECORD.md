@@ -74,7 +74,7 @@ Before the first record the Receiver sat at 112.4 MiB. It was not OOM killed and
 
 ## Reproduce
 
-`rig/README.md` lists the images by digest, the demo checkout, the seed and the one command
+`rig/SETUP.md` lists the images by digest, the demo checkout, the seed and the one command
 (`rig/go.sh`) that runs the quiet run, the POC, the install values and the scheduled run, and
 stops itself. `rig/analyze.py` and `rig/report.py` regenerate `results/results.md` byte for
 byte from the committed captures.
