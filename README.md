@@ -32,7 +32,7 @@ Where a test ran on a platform, most figures come from the platform's own meter.
 
 | Benchmark | What it measures | Result |
 |---|---|---|
-| [clickhouse-clickstack](clickhouse-clickstack/) | Disk used by different layouts of the ClickStack table | A message-type column in the sort key made the table 13.1% smaller with the original text kept. The SQL decoder for compact events returned different text for 78% of rows |
+| [clickhouse-clickstack](clickhouse-clickstack/) | Disk used by different layouts of the ClickStack table | A message-type column in the sort key made the table 13.1% smaller with the original text kept |
 | [clickhouse-inflate](clickhouse-inflate/) | Query cost of the two ways a ClickHouse lambda can read an array | With arrays passed as arguments the query took 548 ms, and with arrays read by subscript it hit the memory cap |
 | [clickhouse-cloud-elasticity](clickhouse-cloud-elasticity/) | ClickHouse Cloud compute bill when 65.3% of rows are written | Billed compute fell to 0.749 of the full feed's from a 4-unit start, and stayed the same from a 3-unit start |
 | [clickstack-e2e](clickstack-e2e/) | Over-cap rows in an object store, queried together with hot rows | 13,010 rows hot and 24,526 in the store counted back to all 37,536 |

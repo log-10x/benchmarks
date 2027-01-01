@@ -10,8 +10,6 @@ How much disk can ClickStack's log table save with the original text kept? Addin
 
 Sorting by type first weakens the time-range primary key.
 
-10x compact events were also loaded. The SQL decoder tested here returned different text for 78% of those rows and is not offered.
-
 Half the rows, sampled uniformly, cost 39% of the insert and merge CPU, and a quarter cost 17%. Removing the two largest message types left 73% of the rows and 83% of the CPU.
 
 ## How it was measured
@@ -30,4 +28,4 @@ KEEP=1 ./run.sh      # the storage tables, leaves ClickHouse up
 
 The scripts need Docker and about 4 GB of disk. The storage run downloads the capture and takes about 20 minutes.
 
-[RECORD.md](RECORD.md) has the other layouts, the decoder diagnosis and the insert, merge and query runs.
+[RECORD.md](RECORD.md) has the full method and the insert, merge and query runs.
