@@ -22,7 +22,7 @@ Arrays passed together must have the same length, so pad the shorter ones with `
 
 ## How it was measured
 
-ClickHouse 25.8.28.1 ran in Docker, pinned to 8 GiB and 8 CPUs. The query is `sum(length(decoded_log))` over a view that decodes 10x compact log events. Times average the second and third of three runs.
+ClickHouse 25.8.28.1 ran in Docker, pinned to 8 GiB and 8 CPUs. The query is `sum(length(decoded_log))` over a view that decodes 10x compact log events. Times average the second and third of three runs. Every figure is from [results.json](results.json).
 
 - The bounded run used a block size of 64, 4 threads and a 6000000000-byte query limit.
 - Both lambdas return the same bytes. Whether that output matches the original log text is measured in [clickhouse-clickstack](../clickhouse-clickstack/), where most rows do not match.

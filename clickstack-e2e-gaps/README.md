@@ -30,6 +30,9 @@ cd clickstack-e2e-gaps
 ./gap1_multiday_pruning.sh      # or any gap*.sh; LINES=20000 for a short run
 ```
 
-Each script needs about 7 GB of Docker memory and 3 GB of disk.
+Each script needs about 7 GB of Docker memory and 3 GB of disk. Two need more (see `lib.sh`):
+
+- Gap 3 needs an engine jar in `PATCHED_JAR`, with `TENX_CONFIG_TREE` and `TENX_MODULES_TREE` set.
+- The acknowledge-after-writing runs in gap 4 need the same, or an engine image that answers after writing in `CSE_ENGINE_IMAGE`.
 
 [RECORD.md](RECORD.md) has what each script measures, each run's build and settings, and a guide to [results/](results/).

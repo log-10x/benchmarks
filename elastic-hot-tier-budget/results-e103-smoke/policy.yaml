@@ -64,7 +64,7 @@ schedule:
   scheduler: github_actions
 
 config_plane:
-  repo: /Users/talweiss/git/l1x-co/wt-e103-hottier/elastic-hot-tier-budget/results-e103-smoke/policy-clone
+  repo: ~/git/l1x-co/wt-e103-hottier/elastic-hot-tier-budget/results-e103-smoke/policy-clone
   delivery: gitops
   # the run commits straight to this branch; the engine's gitops pull reads it (GH_BRANCH)
   policy_branch: test/elastic-hot-tier-policy

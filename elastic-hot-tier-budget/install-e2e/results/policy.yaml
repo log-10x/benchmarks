@@ -65,7 +65,7 @@ schedule:
   scheduler: github_actions
 
 config_plane:
-  repo: /Users/talweiss/git/l1x-co/wt-e100-bench/elastic-hot-tier-budget/install-e2e/results/policy-git/checkout
+  repo: ~/git/l1x-co/wt-e100-bench/elastic-hot-tier-budget/install-e2e/results/policy-git/checkout
   delivery: gitops
   # the run commits straight to this branch; the engine's gitops pull reads it (GH_BRANCH)
   policy_branch: log10x-policy

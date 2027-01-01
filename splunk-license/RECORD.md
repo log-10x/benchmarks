@@ -206,4 +206,4 @@ there.
 
 ## The Monitoring Console searches
 
-Each search in [conf/searches](conf/searches/) leaves out one thing from the console's own: the stack or pool size overlay macro, which adds the quota as a second series and no usage figure.
+The two Monitoring Console searches in [conf/searches](conf/searches/), `mc_historic_by_index.spl` and `mc_historic_no_split.spl`, each leave out one thing from the console's own: the stack or pool size overlay macro, which adds the quota as a second series and no usage figure.

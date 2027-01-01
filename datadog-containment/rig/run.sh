@@ -14,7 +14,7 @@
 #                 runs once per run even when several stoppers call it
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
-DEMO=${DEMO:-/Users/talweiss/git/l1x-co/otel-demo-3.1.0}
+DEMO=${DEMO:-$HOME/git/l1x-co/otel-demo-3.1.0}
 export RIG_DIR=$HERE
 export RIG_DATA=${RIG_DATA:-$HERE/../results/data}
 export DEMO_VERSION=3.1.0

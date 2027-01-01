@@ -15,7 +15,7 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 export RIG_DIR=$HERE
 RESULTS=${RESULTS:-$HERE/../results}
 export RIG_DATA=${RIG_DATA:-$RESULTS/data}
-export MCP=${MCP:-/Users/talweiss/git/l1x-co/wt-elastic-mcp}
+export MCP=${MCP:-$HOME/git/l1x-co/wt-elastic-mcp}
 VALUES=$RESULTS/values
 mkdir -p "$RIG_DATA" "$RESULTS"
 T=$RESULTS/timeline.jsonl

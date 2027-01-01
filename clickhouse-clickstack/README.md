@@ -11,7 +11,7 @@ How much disk can ClickStack's log table save with the original text kept? Addin
 
 Sorting by type first weakens the time-range primary key.
 
-For ClickHouse, 10x keeps the original text and adds the message type. The SQL decoder tested here misread 78% of compact rows and is not offered.
+The SQL decoder tested here misread 78% of compact rows and is not offered.
 
 Writing fewer rows also saves compute. Half the rows, sampled uniformly, cost 39% of the insert and merge CPU, and a quarter cost 17%.
 

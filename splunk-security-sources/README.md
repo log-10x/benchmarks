@@ -1,6 +1,6 @@
 # Splunk license on security and application sources
 
-How much Splunk license does compact form save on security logs? Over 70 million public events from five sources, it used 66.0% less. Every event compared read back with the same text.
+How much Splunk license does compact form save on security logs? On 70 million public events from five sources, it used 66.0% less. Every event compared read back with the same text.
 
 | Sourcetype | Raw GB | Compact GB | Saved |
 |---|---:|---:|---:|
