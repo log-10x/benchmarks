@@ -37,7 +37,7 @@
   }
  },
  "log10x_mcp": {
-  "path": "/Users/talweiss/git/l1x-co/wt-mcp-warm",
+  "path": "~/git/l1x-co/wt-mcp-warm",
   "commit": "c1b456abcce205ef8098f9c59082d63fa7580681",
   "branch": "feat/elastic-tierdown-warm",
   "describe": "c1b456a Hot-tier run counts tier_down in flight only on hot; recipe places tier_down on warm; 1.30.85",

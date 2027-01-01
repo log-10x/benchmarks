@@ -2,7 +2,7 @@
 === preflight
 
 === sample
-/Users/talweiss/git/l1x-co/benchmarks/clickstack-e2e/data/otel-sample-200mb.log: 215039161 bytes, 197430 lines, sha256 matches
+~/git/l1x-co/benchmarks/clickstack-e2e/data/otel-sample-200mb.log: 215039161 bytes, 197430 lines, sha256 matches
 
 === images
 ghcr.io/log-10x/edge-10x@sha256:3e755bbc14780a27e643e09b76dfd7ec9616cab67833f70daf9420eff646d350

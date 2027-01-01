@@ -56,7 +56,7 @@
       },
       "mcpEnabled": false
     },
-    "password": "<written to /Users/talweiss/git/l1x-co/.claude-tmp/chce-secrets/service.json>"
+    "password": "<written to ~/git/l1x-co/.claude-tmp/chce-secrets/service.json>"
   },
   "requestId": "2a5ddc38-cd24-43c0-8890-1b3cf76fcf5f",
   "status": 200
